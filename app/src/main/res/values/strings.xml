@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipMD</string>
+    <string name="app_subtitle">Clipboard to Markdown</string>
+
+    <!-- Service status -->
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_paused_overlay">Paused — overlay needed</string>
+    <string name="status_running_detail">Listening for copied text with zero idle polling.</string>
+    <string name="status_stopped_detail">Toggle on to show the floating save button after copying.</string>
+    <string name="status_paused_detail">Overlay permission was revoked. Re-grant below to resume.</string>
+
+    <!-- Primary toggle -->
+    <string name="toggle_service_title">Clipboard Monitor</string>
+    <string name="toggle_service_subtitle">Runs quietly in the background</string>
+
+    <!-- Overlay permission card -->
+    <string name="permission_section_title">Permissions</string>
+    <string name="permission_overlay_title">Display over other apps</string>
+    <string name="permission_overlay_granted">Granted — floating button can appear over any app.</string>
+    <string name="permission_overlay_missing">Required so the floating save button can appear when you copy text.</string>
+    <string name="permission_grant_action">Grant Permission</string>
+    <string name="permission_manage_action">Manage</string>
+    <string name="permission_overlay_required_toast">Grant overlay permission to start ClipMD</string>
+
+    <!-- Notification permission (Android 13+) -->
+    <string name="permission_notifications_title">Silent status notification</string>
+    <string name="permission_notifications_missing">Optional on Android 13+ so the system shows the silent service indicator.</string>
+    <string name="permission_allow_action">Allow</string>
+
+    <!-- Preferences card -->
+    <string name="preferences_section_title">Preferences</string>
+    <string name="pref_auto_start_title">Auto-start on boot</string>
+    <string name="pref_auto_start_subtitle">Silently resume monitoring after device restart if enabled</string>
+    <string name="pref_yaml_title">Prepend YAML front-matter</string>
+    <string name="pref_yaml_subtitle">Adds a minimal 2-line timestamp header at the top of each file</string>
+    <string name="pref_yaml_preview_label">Header preview</string>
+
+    <!-- Notification channel & ongoing notification -->
+    <string name="notif_channel_name">Clipboard Monitor</string>
+    <string name="notif_channel_description">Silent background status indicator while ClipMD listens for clipboard changes.</string>
+    <string name="notif_title">ClipMD is listening</string>
+    <string name="notif_text">Tap to open settings</string>
+
+    <!-- Floating button & errors -->
+    <string name="cd_save_clipboard_markdown">Save clipboard text as Markdown</string>
+    <string name="error_save_failed">Could not save Markdown file</string>
+    <string name="error_storage_full">Storage full — could not save file</string>
+    <string name="error_permission_denied">Write permission denied</string>
+    <string name="error_picker_unavailable">No file manager available to save file</string>
+    <string name="error_empty_clip">Clipboard text is no longer available</string>
+    <string name="error_overlay_settings_unavailable">Unable to open overlay settings on this device</string>
+    <string name="error_service_start_failed">Could not start background monitor</string>
+
+    <!-- Footer & workflow summary -->
+    <string name="how_it_works_title">How it works</string>
+    <string name="how_it_works_step_1">1. Copy any text in any app.</string>
+    <string name="how_it_works_step_2">2. Tap the floating save button within 5 seconds.</string>
+    <string name="how_it_works_step_3">3. Pick a folder and confirm to save your .md file.</string>
+    <string name="footer_specs">Event-driven listener  •  Silent channel  •  Zero WakeLocks</string>
+</resources>

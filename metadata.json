@@ -1,0 +1,6 @@
+{
+  "name": "ClipMD",
+  "description": "Lightweight background clipboard monitor with a spring-animated floating button to save copied text directly to Markdown files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

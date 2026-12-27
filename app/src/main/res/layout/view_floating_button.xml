@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Lightweight native View layout for the WindowManager overlay button.
+    Outer FrameLayout provides the 48dp minimum accessible touch target and transparent
+    headroom for the horizontal SpringAnimation overshoot without clipping.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floating_button_root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:paddingStart="16dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="4dp">
+
+    <ImageButton
+        android:id="@+id/floating_save_button"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="end|center_vertical"
+        android:background="@drawable/bg_floating_button"
+        android:clickable="true"
+        android:contentDescription="@string/cd_save_clipboard_markdown"
+        android:elevation="6dp"
+        android:focusable="true"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_save_markdown" />
+
+</FrameLayout>
